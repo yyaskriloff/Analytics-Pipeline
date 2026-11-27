@@ -8,6 +8,7 @@
   "scripts": {
     "build": "npm run build --workspaces --if-present",
     "validate:events": "npm run validate -w @analytics/event-schemas",
+    "generate": "npm run build -w @analytics/event-schemas -w @analytics/shared && npm run start -w @analytics/generator",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },
   "engines": {
